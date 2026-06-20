@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Üretilen veri ve çıktılar
+# (datasets: `python models/data_generator.py` ile, results: `python main.py` ile yeniden üretilir)
+datasets/*.npz
+results/
+
+# OS
+.DS_Store
+Thumbs.db
